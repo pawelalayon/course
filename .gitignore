@@ -16,3 +16,6 @@ set-env.sh
 set-env.ps1
 
 resumenes_aprendedizaje_pawel_dbt_docx/
+
+__pycache__/
+.tmp_dagster_home_*/
